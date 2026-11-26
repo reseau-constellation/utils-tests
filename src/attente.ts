@@ -1,13 +1,14 @@
 import { isBrowser, isElectronRenderer } from "wherearewe";
 import { isNull } from "lodash-es";
 import { TypedEmitter } from "tiny-typed-emitter";
-import { dossierTempo } from "./dossiers.ts";
-import type {InfoRésultat, RésultatRecherche, RetourRecherche, RetourRechercheProfondeur, Oublier, Suivi } from "@constl/interface"
-
-export const dossierTempoPropre = () => {
-  if (isBrowser) window.localStorage.clear();
-  return dossierTempo();
-};
+import type {
+  InfoRésultat,
+  RésultatRecherche,
+  RetourRecherche,
+  RetourRechercheProfondeur,
+  Oublier,
+  Suivi,
+} from "@constl/interface";
 
 export const que = async (
   f: () => boolean | Promise<boolean>,
@@ -25,7 +26,7 @@ export const que = async (
         }
       } catch (e) {
         clearTimeout(chrono);
-        rompre();
+        rompre(e);
       }
     };
     let chrono = setTimeout(fFinale, t);

@@ -1,4 +1,4 @@
-import { isNode, isElectronMain } from "wherearewe";
+import { isNode, isElectronMain, isBrowser } from "wherearewe";
 import { v4 as uuidv4 } from "uuid";
 
 export const dossierTempo = async (): Promise<{
@@ -35,4 +35,9 @@ export const dossierTempo = async (): Promise<{
       },
     };
   }
+};
+
+export const dossierTempoPropre = () => {
+  if (isBrowser) window.localStorage.clear();
+  return dossierTempo();
 };
