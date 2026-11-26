@@ -8,6 +8,9 @@ allowBuilds:
   node-datachannel: true
   unrs-resolver: true
 
+minimumReleaseAgeExclude:
+  - "@constl/interface@1.0.0 || 1.0.1"
+
 overrides:
   playwright-core: "1.65.1"
 

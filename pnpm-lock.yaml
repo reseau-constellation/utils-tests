@@ -147,6 +147,9 @@ importers:
         specifier: ^2.0.1
         version: 2.0.1
     devDependencies:
+      '@constl/interface':
+        specifier: 1.0.1
+        version: 1.0.1
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@9.39.5(supports-color@10.2.2))
@@ -670,6 +673,10 @@ packages:
   '@colors/colors@1.5.0':
     resolution: {integrity: sha512-ooWCrlZP11i8GImSjTHYHLkvFDP48nS4+204nGb1RiX/WXYHmJA2III9/e2DWVabCESdW7hBAEzHRqUn9OUVvQ==}
     engines: {node: '>=0.1.90'}
+
+  '@constl/interface@1.0.1':
+    resolution: {integrity: sha512-ic9wSUVFq+kca6VmItHFrp8XtcuwTAXGv+IodWRwA1DUzbIWYgPogr5iKO/a1NUNYViuFvO1tyAJkUWTLcSfpg==}
+    engines: {node: '>=20'}
 
   '@cspell/cspell-bundled-dicts@10.5.2':
     resolution: {integrity: sha512-1EVGMy+/Ayjpu2r4i4x3K44kWoVbrdramIR+cX75fo5bDMgb1MXf7vIEfFKETY1h4eczd40SxM46twxrCxTwRw==}
@@ -8214,6 +8221,10 @@ snapshots:
       '@chainsafe/is-ip': 2.1.0
 
   '@colors/colors@1.5.0': {}
+
+  '@constl/interface@1.0.1':
+    dependencies:
+      genversion: 3.2.0
 
   '@cspell/cspell-bundled-dicts@10.5.2':
     dependencies:

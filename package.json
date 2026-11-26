@@ -23,17 +23,8 @@
     "publier": "pnpm test && pnpm compiler:prod && (git commit -a -m 'version' || true) && pnpm stage publish",
     "versioner": "pnpm genversion  --es6 --semi src/version.ts"
   },
-  "watch": {
-    "build": {
-      "patterns": "./src/**/*",
-      "extensions": [
-        ".ts",
-        ".tsx"
-      ]
-    },
-    "postbuild": "./dist/**/*"
-  },
   "devDependencies": {
+    "@constl/interface": "1.0.1",
     "@eslint/js": "^10.0.1",
     "@orbitdb/core-types": "^2.0.0",
     "@types/crypto-js": "^4.2.2",
