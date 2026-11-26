@@ -21,9 +21,16 @@ export {
   attendreFichierExiste,
   attendreFichierModifié,
   que,
+  obtenir,
 } from "./attente.js";
 export { obtConfigEsbuild, générerConfigÆgir } from "./config.js";
 export { créerConstellationsTest } from "./constellation.js";
 export { dossierTempo } from "./dossiers.js";
 export { créerHéliasTest } from "./hélia.js";
 export { créerOrbitesTest, attendreSync } from "./orbite.js";
+export type {
+  Suivi,
+  Oublier,
+  RetourRecherche,
+  RetourRechercheProfondeur,
+} from "./types.ts";
