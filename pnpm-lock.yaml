@@ -67,7 +67,7 @@ importers:
         version: 3.0.2
       '@orbitdb/core':
         specifier: ^4.0.0
-        version: 4.0.0
+        version: 4.0.1
       blockstore-core:
         specifier: ^7.0.1
         version: 7.0.1
@@ -1729,8 +1729,8 @@ packages:
   '@orbitdb/core-types@2.0.0':
     resolution: {integrity: sha512-iCSmXrbElVEN8qkqA2DbTdzM66z8dc5BllxHFLT6TxYguXoBdzf1TyYOpi7OVflD/YWi1AiWen01UdamAVaGlw==}
 
-  '@orbitdb/core@4.0.0':
-    resolution: {integrity: sha512-JPnoVzNYxJ8XxjXVzkuVOK/eLzz5xGzRHhPJaUdDhWwBDqvQkpks7bxL4qiA+HswN7EgyC6u20WIt62fRU9wDg==}
+  '@orbitdb/core@4.0.1':
+    resolution: {integrity: sha512-PWSV+ObcTQONxzLbnhBmwmZuWrk+IKPxGn3sIOLX/5fHUFHwhuUyZi0vrDQsf6wsuy/QN0ZsMb9hdJbcDadf4g==}
     engines: {node: '>=22.0.0'}
 
   '@oven/bun-darwin-aarch64@1.4.5':
@@ -5954,9 +5954,9 @@ packages:
     resolution: {integrity: sha512-6Lh3jQPLthYujSrlw6ccWXBGZTkoTCz27Hd92g79LH/kjAbgoEu0t442cCCNbegPSJsA0lwDX8z0bcKtkpA32g==}
     engines: {node: '>=18'}
 
-  p-queue@8.1.1:
-    resolution: {integrity: sha512-aNZ+VfjobsWryoiPnEApGGmf5WmNsCo9xu8dfaYamG5qaLP7ClhLN6NgsFe6SwJ2UbLEBK5dv9x8Mn5+RVhMWQ==}
-    engines: {node: '>=18'}
+  p-queue@10.0.0:
+    resolution: {integrity: sha512-P2wrCri3bhGLPo3kX7qYVXbo/5GvaVATU0DpO24CbeT53Y4z35t8JUWku04ERpXHUYB5rPMi3TkWE3fmJgx5rA==}
+    engines: {node: '>=22'}
 
   p-queue@9.3.5:
     resolution: {integrity: sha512-Lki/zhXFVmDhesBUn/yHRLW9Bte7mE7xoFHzTR8sIomV7a2z+LxYAPkGvdfidNiu4fKSfjtawixxSHcZci5QcQ==}
@@ -9745,7 +9745,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@orbitdb/core@4.0.0':
+  '@orbitdb/core@4.0.1':
     dependencies:
       '@ipld/dag-cbor': 9.2.7
       '@libp2p/crypto': 5.2.1
@@ -9754,9 +9754,9 @@ snapshots:
       level: 10.0.0
       lru: 3.1.0
       multiformats: 13.4.2
-      p-queue: 8.1.1
+      p-queue: 10.0.0
       timeout-abort-controller: 3.0.0
-      uint8arrays: 5.1.1
+      uint8arrays: 6.1.1
 
   '@oven/bun-darwin-aarch64@1.4.5':
     optional: true
@@ -15072,10 +15072,7 @@ snapshots:
 
   p-map@7.1.1: {}
 
-  p-queue@8.1.1:
-    dependencies:
-      eventemitter3: 5.0.4
-      p-timeout: 6.1.4
+  p-queue@10.0.0: {}
 
   p-queue@9.3.5:
     dependencies:
