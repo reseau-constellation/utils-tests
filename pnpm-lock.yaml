@@ -67,7 +67,7 @@ importers:
         version: 3.0.2
       '@orbitdb/core':
         specifier: ^4.0.0
-        version: 4.0.2
+        version: 4.0.3
       blockstore-core:
         specifier: ^7.0.1
         version: 7.0.1
@@ -1689,8 +1689,8 @@ packages:
   '@orbitdb/core-types@2.0.0':
     resolution: {integrity: sha512-iCSmXrbElVEN8qkqA2DbTdzM66z8dc5BllxHFLT6TxYguXoBdzf1TyYOpi7OVflD/YWi1AiWen01UdamAVaGlw==}
 
-  '@orbitdb/core@4.0.2':
-    resolution: {integrity: sha512-pR6/YIV+LgeI9TCW7Kf6bvQyZjsya0M/0FqiCfaYQrKG6mla0C1IFRkOTx8zFr0ZszP92uaOYg6NrhLLZau6/g==}
+  '@orbitdb/core@4.0.3':
+    resolution: {integrity: sha512-boYGjV68pDr4+I4hPFL07A//tTPYcH53JDx9quW0dcwBIT7vGXI+0wgLgOpKz4ZAuzBRb+d+zmqPk5Yr88yT7g==}
     engines: {node: '>=22.0.0'}
 
   '@oven/bun-darwin-aarch64@1.4.5':
@@ -9109,7 +9109,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@orbitdb/core@4.0.2':
+  '@orbitdb/core@4.0.3':
     dependencies:
       '@ipld/dag-cbor': 9.2.7
       '@libp2p/crypto': 5.2.1
