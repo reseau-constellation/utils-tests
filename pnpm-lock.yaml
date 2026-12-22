@@ -5,7 +5,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  playwright-core: 1.66.0
+  playwright-core: 1.66.1
 
 importers:
 
@@ -224,7 +224,7 @@ importers:
         version: 12.0.3
       playwright:
         specifier: ^1.65.1
-        version: 1.66.0
+        version: 1.66.1
       prettier:
         specifier: ^3.10.1
         version: 3.10.3
@@ -5834,8 +5834,8 @@ packages:
     resolution: {integrity: sha512-nDywThFk1i4BQK4twPQ6TA4RT8bDY96yeuCVBWL3ePARCiEKDRSrNGbFIgUJpLp+XeIR65v8ra7WuJOFUBtkMA==}
     engines: {node: '>=8'}
 
-  playwright-core@1.66.0:
-    resolution: {integrity: sha512-VjAtmvoI0E5oNYeas7l4sVNybr2Q0fW67YLQGdXQgYvG4YV2DivtSDRaKnVuJuRYhqE6lBs/Mbq7B0FELupSjA==}
+  playwright-core@1.66.1:
+    resolution: {integrity: sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -5844,8 +5844,8 @@ packages:
     engines: {node: '>=16.0.0'}
     hasBin: true
 
-  playwright@1.66.0:
-    resolution: {integrity: sha512-GG19jftmeefQi14e+ovv4xQP+ZSZubqV7ZMcszvP27vE9Ke2SX/RlwmToHvq+IWCTZnidHuEWgdG3j8tqgwTfg==}
+  playwright@1.66.1:
+    resolution: {integrity: sha512-dc9JMi1mUPTn0lNKkxLZQBFbFV3pU2xJjjCKx6mNi20ipII36WjWGsf+Yh/J7HrL5dxl4QtR3G892K/FLabMPw==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -14318,7 +14318,7 @@ snapshots:
     dependencies:
       find-up: 3.0.0
 
-  playwright-core@1.66.0: {}
+  playwright-core@1.66.1: {}
 
   playwright-test@15.0.1:
     dependencies:
@@ -14341,7 +14341,7 @@ snapshots:
       ora: 9.4.1
       p-timeout: 7.0.2
       path-browserify: 1.0.1
-      playwright-core: 1.66.0
+      playwright-core: 1.66.1
       polka: 0.5.2
       premove: 4.0.0
       process: 0.11.10
@@ -14358,9 +14358,9 @@ snapshots:
     transitivePeerDependencies:
       - monocart-coverage-reports
 
-  playwright@1.66.0:
+  playwright@1.66.1:
     dependencies:
-      playwright-core: 1.66.0
+      playwright-core: 1.66.1
 
   please-upgrade-node@3.2.0:
     dependencies:
